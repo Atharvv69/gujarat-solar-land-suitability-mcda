@@ -1,0 +1,14 @@
+earthengine-api>=1.0
+geemap>=0.30
+geopandas>=1.0
+rasterio>=1.4
+scipy>=1.13
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+shapely>=2.0
+requests>=2.31
+jupyter>=1.0
+ipykernel>=6.29
+nbconvert>=7.16
+nbformat>=5.10
