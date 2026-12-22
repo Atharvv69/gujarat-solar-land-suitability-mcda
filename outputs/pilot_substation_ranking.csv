@@ -1,0 +1,87 @@
+rank,osm_id,name,voltage_raw,voltage_tier,lat,lon,usable_hm_5km_km2,high_only_5km_km2,small_parcels_0p5_2mw_count,small_parcels_area_km2,largest_contiguous_km2,dist_to_road_km,composite_score,spare_capacity_mw
+1,175344553,Radhanpur,66000,66 kV,23.82438,71.59517,53.44,5.11,69,1.13,1539.36,0.09,0.8205,Data unavailable — requires utility confirmation
+2,175344551,IOC,66000,66 kV,23.80914,71.61477,52.46,8.13,70,1.17,1539.36,0.21,0.81,Data unavailable — requires utility confirmation
+3,435850479,Sami,66000,66 kV,23.69287,71.77971,66.17,3.57,39,0.65,1539.36,0.11,0.7888,Data unavailable — requires utility confirmation
+4,416136660,Varahi,66000,66 kV,23.78927,71.45585,55.89,1.88,49,0.73,1539.36,0.07,0.7582,Data unavailable — requires utility confirmation
+5,1436895886,Nani Chandur,66000,66 kV,23.59062,71.62494,73.53,8.66,16,0.21,1539.36,0.06,0.7515,Data unavailable — requires utility confirmation
+6,193369784,Santalpur,66000,66 kV,23.776,71.17559,55.64,3.98,45,0.7,238.09,0.12,0.7371,Data unavailable — requires utility confirmation
+7,1436784515,(unnamed),66000,66 kV,23.50042,71.78382,61.98,2.52,33,0.5,1539.36,0.21,0.7282,Data unavailable — requires utility confirmation
+8,222880747,Bhadrada,66000,66 kV,23.66579,71.5802,60.37,7.3,32,0.54,1539.36,0.04,0.7233,Data unavailable — requires utility confirmation
+9,1436895885,Mujpur,66000,66 kV,23.59193,71.85105,69.63,4.39,15,0.21,1539.36,0.1,0.717,Data unavailable — requires utility confirmation
+10,416136659,Lanco,66000,66 kV,23.66652,71.57939,60.24,7.35,30,0.51,1539.36,0.15,0.7074,Data unavailable — requires utility confirmation
+11,416136632,(unnamed),66000,66 kV,23.67859,71.56342,58.52,7.75,36,0.59,1539.36,0.35,0.7069,Data unavailable — requires utility confirmation
+12,608978857,(unnamed),66000,66 kV,23.65207,71.69482,69.94,3.93,25,0.4,1539.36,1.0,0.7036,Data unavailable — requires utility confirmation
+13,1388042085,(unnamed),66000,66 kV,23.90695,71.50935,68.59,3.93,21,0.4,251.61,0.68,0.6977,Data unavailable — requires utility confirmation
+14,1436895883,Harij,66000,66 kV,23.69679,71.89913,53.12,1.32,38,0.53,1539.36,0.23,0.6838,Data unavailable — requires utility confirmation
+15,1388042089,NTPC Radhanpur,66000,66 kV,23.82142,71.6791,60.51,5.57,37,0.57,1539.36,1.05,0.6816,Data unavailable — requires utility confirmation
+16,1590347154,(unnamed),untagged,untagged,23.80241,71.36031,57.02,3.99,34,0.58,1539.36,0.53,0.6768,Data unavailable — requires utility confirmation
+17,416136658,HPCL,66000,66 kV,23.7647,71.18277,45.94,3.76,46,0.74,238.09,0.16,0.6691,Data unavailable — requires utility confirmation
+18,416136636,(unnamed),66000,66 kV,23.69341,71.56373,59.02,9.61,33,0.53,1539.36,0.87,0.6659,Data unavailable — requires utility confirmation
+19,416136657,Dahisar,66000,66 kV,23.93142,71.51773,67.09,3.51,28,0.47,251.61,1.49,0.6648,Data unavailable — requires utility confirmation
+20,1387985444,Kansa,66000,66 kV,23.92656,72.07236,60.37,1.0,18,0.27,91.8,0.08,0.664,Data unavailable — requires utility confirmation
+21,1388042092,Bandhavad,66000,66 kV,23.92272,71.64189,59.66,0.45,19,0.3,251.61,0.07,0.6636,Data unavailable — requires utility confirmation
+22,1436895877,Adiya,66000,66 kV,23.77888,72.01994,59.16,0.08,19,0.32,102.84,0.05,0.6613,Data unavailable — requires utility confirmation
+23,416136635,(unnamed),66000,66 kV,23.92839,71.52138,67.05,3.5,29,0.48,251.61,1.62,0.6605,Data unavailable — requires utility confirmation
+24,1387985438,Kamboi,66000,66 kV,23.68436,72.01835,64.26,1.26,9,0.17,98.39,0.06,0.6566,Data unavailable — requires utility confirmation
+25,1435996562,Khorasam,66000,66 kV,23.65936,72.06735,60.62,0.34,16,0.23,92.63,0.14,0.6539,Data unavailable — requires utility confirmation
+26,193229444,Charanka,66000,66 kV,23.89108,71.21226,24.96,5.74,77,1.25,238.09,0.06,0.6507,Data unavailable — requires utility confirmation
+27,1590347153,(unnamed),untagged,untagged,23.79677,71.36178,57.18,4.04,36,0.6,1539.36,1.14,0.648,Data unavailable — requires utility confirmation
+28,1387985442,Kansa TSS,66000,66 kV,23.93502,72.06436,63.08,1.64,17,0.26,91.8,0.69,0.6413,Data unavailable — requires utility confirmation
+29,193229438,(unnamed),untagged,untagged,23.88997,71.20673,23.53,5.32,76,1.25,238.09,0.15,0.6308,Data unavailable — requires utility confirmation
+30,1436895864,TSS,66000,66 kV,23.76007,71.1779,43.56,3.92,46,0.71,238.09,0.51,0.6302,Data unavailable — requires utility confirmation
+31,608270190,(unnamed),66000,66 kV,23.89657,71.21893,24.44,5.03,77,1.26,238.09,0.36,0.6282,Data unavailable — requires utility confirmation
+32,1436895871,Duharampura,66000,66 kV,23.86417,72.02597,61.12,0.06,8,0.14,37.14,0.1,0.6276,Data unavailable — requires utility confirmation
+33,1435996575,Samalpati,66000,66 kV,23.88874,72.12971,45.27,0.46,35,0.44,91.8,0.05,0.6266,Data unavailable — requires utility confirmation
+34,193229427,(unnamed),untagged,untagged,23.89092,71.20567,22.94,4.99,77,1.28,238.09,0.28,0.6225,Data unavailable — requires utility confirmation
+35,193229440,(unnamed),untagged,untagged,23.8835,71.192,25.52,6.68,69,1.18,238.09,0.06,0.6222,Data unavailable — requires utility confirmation
+36,1435937413,Chanasma,66000,66 kV,23.72175,72.10731,56.23,0.01,15,0.15,92.63,0.1,0.6209,Data unavailable — requires utility confirmation
+37,1336635122,(unnamed),untagged,untagged,23.88444,71.19462,25.1,6.49,69,1.18,238.09,0.06,0.6192,Data unavailable — requires utility confirmation
+38,1387985436,RMTL Harij,66000,66 kV,23.67258,72.00022,63.63,1.43,9,0.14,98.39,0.64,0.616,Data unavailable — requires utility confirmation
+39,1362637268,Mesar,66000,66 kV,24.02426,72.21555,58.45,0.07,13,0.18,26.17,0.33,0.6144,Data unavailable — requires utility confirmation
+40,1362637228,Balisana,66000,66 kV,23.82298,72.26262,53.61,0.09,17,0.24,75.11,0.05,0.6134,Data unavailable — requires utility confirmation
+41,1435937429,Anavada,66000,66 kV,23.8509,72.07043,53.95,0.03,16,0.22,92.63,0.07,0.6105,Data unavailable — requires utility confirmation
+42,1362637258,Mudana,66000,66 kV,23.94288,72.41053,45.55,2.14,31,0.4,33.93,0.11,0.6086,Data unavailable — requires utility confirmation
+43,472639613,(unnamed),untagged,untagged,23.89877,71.22221,24.85,4.96,72,1.19,238.09,0.46,0.6047,Data unavailable — requires utility confirmation
+44,1436895881,GRT Solar,66000,66 kV,23.71184,71.87938,55.82,1.3,39,0.57,1539.36,1.96,0.5993,Data unavailable — requires utility confirmation
+45,193229439,(unnamed),untagged,untagged,23.89811,71.21706,22.79,4.51,76,1.25,238.09,0.59,0.598,Data unavailable — requires utility confirmation
+46,1435768981,Jangral,66000,66 kV,24.03647,72.15981,51.81,0.18,17,0.25,33.63,0.13,0.5955,Data unavailable — requires utility confirmation
+47,1362637269,(unnamed),66000,66 kV,24.02025,72.2162,58.07,0.07,15,0.2,26.17,0.75,0.5936,Data unavailable — requires utility confirmation
+48,1436895875,Katra,66000,66 kV,23.80792,71.87396,66.32,0.61,6,0.11,1539.36,1.12,0.5932,Data unavailable — requires utility confirmation
+49,1388042088,NTPC Radhanpur,66000,66 kV,23.85799,71.6698,59.45,0.73,33,0.5,1539.36,2.13,0.5904,Data unavailable — requires utility confirmation
+50,1362637257,IOCL,66000,66 kV,23.95198,72.36826,32.32,0.53,48,0.63,75.11,0.12,0.5821,Data unavailable — requires utility confirmation
+51,1436283277,Ashahi,66000,66 kV,23.69582,72.16561,53.02,0.13,10,0.13,24.22,0.2,0.5714,Data unavailable — requires utility confirmation
+52,608270192,(unnamed),untagged,untagged,23.89415,71.20172,21.88,4.85,72,1.21,238.09,0.73,0.5665,Data unavailable — requires utility confirmation
+53,1435937410,Norta,66000,66 kV,23.80592,72.1936,52.04,0.05,8,0.1,75.11,0.05,0.5656,Data unavailable — requires utility confirmation
+54,1362637229,Punasan,66000,66 kV,23.88407,72.27684,46.53,0.32,17,0.24,75.11,0.05,0.5626,Data unavailable — requires utility confirmation
+55,1435937424,Manund,66000,66 kV,23.80751,72.12737,43.69,0.38,32,0.51,92.63,0.72,0.5613,Data unavailable — requires utility confirmation
+56,472639611,(unnamed),untagged,untagged,23.9032,71.22754,23.62,4.71,67,1.11,238.09,0.76,0.5569,Data unavailable — requires utility confirmation
+57,1362637256,Sujanpur,66000,66 kV,23.95602,72.37198,31.17,0.52,48,0.66,75.11,0.4,0.5564,Data unavailable — requires utility confirmation
+58,225033214,Kamliwada,66000,66 kV,23.86474,72.23,46.96,0.15,13,0.17,75.11,0.07,0.5482,Data unavailable — requires utility confirmation
+59,193229425,(unnamed),untagged,untagged,23.89984,71.20935,21.13,4.14,73,1.21,238.09,1.07,0.544,Data unavailable — requires utility confirmation
+60,472639617,Dunawada,66000,66 kV,23.8679,71.95734,51.43,0.84,3,0.03,102.84,0.05,0.541,Data unavailable — requires utility confirmation
+61,1388042058,Sampra,66000,66 kV,23.9665,71.9787,47.51,1.35,10,0.2,91.8,0.36,0.5219,Data unavailable — requires utility confirmation
+62,193229430,(unnamed),untagged,untagged,23.90538,71.2173,20.19,3.62,73,1.22,238.09,1.33,0.5211,Data unavailable — requires utility confirmation
+63,472639614,(unnamed),untagged,untagged,23.90504,71.21833,20.51,3.64,71,1.17,238.09,1.25,0.5203,Data unavailable — requires utility confirmation
+64,1362714091,Manund,66000,66 kV,23.72499,72.26013,45.93,0.03,7,0.11,30.08,0.06,0.5172,Data unavailable — requires utility confirmation
+65,193369778,(unnamed),untagged,untagged,23.9031,71.20936,19.95,3.98,72,1.2,238.09,1.4,0.5109,Data unavailable — requires utility confirmation
+66,1436283273,Dhinoj,66000,66 kV,23.6626,72.28228,31.05,0.05,30,0.45,24.22,0.09,0.5019,Data unavailable — requires utility confirmation
+67,193229426,(unnamed),untagged,untagged,23.89926,71.19391,20.3,4.94,70,1.17,238.09,1.46,0.5016,Data unavailable — requires utility confirmation
+68,1362637238,Khali,66000,66 kV,23.89371,72.36021,23.39,0.4,37,0.48,75.11,0.04,0.4785,Data unavailable — requires utility confirmation
+69,193229433,(unnamed),untagged,untagged,23.90236,71.20193,19.87,4.48,65,1.11,238.09,1.61,0.4689,Data unavailable — requires utility confirmation
+70,1436283276,Keshani,66000,66 kV,23.71311,72.17906,49.5,0.12,13,0.18,24.22,1.75,0.4617,Data unavailable — requires utility confirmation
+71,1436283286,Maniyari,66000,66 kV,23.59252,72.06708,30.55,0.53,20,0.25,14.83,0.07,0.459,Data unavailable — requires utility confirmation
+72,193229441,(unnamed),untagged,untagged,23.90266,71.19398,19.58,4.74,66,1.12,7.61,1.82,0.4578,Data unavailable — requires utility confirmation
+73,193229436,(unnamed),untagged,untagged,23.91038,71.21733,17.84,3.36,69,1.14,238.09,1.84,0.4562,Data unavailable — requires utility confirmation
+74,1362637246,Kakoshi,66000,66 kV,23.99324,72.31247,42.74,0.25,19,0.23,26.17,1.52,0.4519,Data unavailable — requires utility confirmation
+75,193229423,(unnamed),untagged,untagged,23.9089,71.2094,17.85,3.57,66,1.13,238.09,2.0,0.4342,Data unavailable — requires utility confirmation
+76,193229435,(unnamed),untagged,untagged,23.90939,71.21057,17.68,3.46,66,1.14,238.09,2.0,0.4329,Data unavailable — requires utility confirmation
+77,608270194,(unnamed),untagged,untagged,23.90994,71.2058,17.36,3.6,62,1.05,238.09,2.24,0.3995,Data unavailable — requires utility confirmation
+78,225010068,Bhatsan,66000,66 kV,24.1178,72.1631,30.11,0.0,6,0.07,33.63,0.07,0.3991,Data unavailable — requires utility confirmation
+79,193229424,(unnamed),untagged,untagged,23.91488,71.21738,15.81,3.1,63,1.05,238.09,2.31,0.3881,Data unavailable — requires utility confirmation
+80,632161491,(unnamed),untagged,untagged,23.90628,71.18636,17.36,4.61,62,1.09,7.61,2.47,0.3851,Data unavailable — requires utility confirmation
+81,608270196,(unnamed),untagged,untagged,23.91046,71.19214,16.44,4.31,58,1.0,7.61,2.71,0.3474,Data unavailable — requires utility confirmation
+82,193229431,(unnamed),untagged,untagged,23.9109,71.194,16.31,4.22,58,1.0,7.61,2.72,0.3458,Data unavailable — requires utility confirmation
+83,193229437,(unnamed),untagged,untagged,23.9144,71.18945,14.41,3.78,59,1.04,7.61,3.2,0.3063,Data unavailable — requires utility confirmation
+84,472639612,(unnamed),untagged,untagged,23.9151,71.19261,14.03,3.61,57,0.97,7.61,3.21,0.2949,Data unavailable — requires utility confirmation
+85,608270193,(unnamed),untagged,untagged,23.92212,71.21737,11.32,2.51,55,0.94,238.09,3.07,0.2761,Data unavailable — requires utility confirmation
+86,608270195,(unnamed),untagged,untagged,23.92157,71.18635,10.74,2.7,54,0.92,7.61,4.05,0.2068,Data unavailable — requires utility confirmation
